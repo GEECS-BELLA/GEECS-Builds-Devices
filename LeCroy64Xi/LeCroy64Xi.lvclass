@@ -48,13 +48,13 @@
 		<Property Name="NI.ClassItem.State" Type="Int">1350574608</Property>
 	</Item>
 	<Item Name="Acquire.vi" Type="VI" URL="../LeCroy64Xi/Acquire.vi">
-		<Property Name="NI.ClassItem.ConnectorPane" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!'V!!!!$Q!-1#%'=X2B&gt;(6T!!!,1!-!"'.P:'5!!""!-0````]'=W^V=G.F!!!71&amp;!!!Q!!!!%!!AFF=H*P=C"P&gt;81!&amp;%!Q`````QNO:8=A9W^N&lt;7&amp;O:!!11$$`````"U.P&lt;7VB&lt;G1!$%!Q`````Q."=G=!%E"!!!(`````!!9%18*H=Q!!,!$R!!!!!!!!!!%.2(*J&gt;G6S48.H,G.U&lt;!!71&amp;!!!A!&amp;!!=(48.H)'^V&gt;!!Q1(!!(A!!&amp;"*-:5.S&lt;XEW.&amp;BJ,GRW9WRB=X-!!""17%F%;7&gt;J&gt;'F[:8)A&lt;X6U!!!%!!!!)%"1!!-!!!!"!!)4:8*S&lt;X)A;7YA+'ZP)'6S=G^S+1!M!0%!!!!!!!!!!1V%=GFW:8*.=W=O9X2M!":!5!!#!!5!"Q:.=W=A;7Y!!#Z!=!!?!!!5%ERF1X*P?49U7'EO&lt;(:D&lt;'&amp;T=Q!!$V"9352J:WFU;8JF=C"J&lt;A"5!0!!$!!$!!1!#!!*!!I!#A!+!!I!#Q!+!!Q!$1-!!(A!!!U)!!!*!!!!$1I!!)E!!!!!!!!!!!!!!!!!!!!!!!!!#A!!!!!!!!!)!!!!E!!!!!!"!!Y!!!!!</Property>
+		<Property Name="NI.ClassItem.ConnectorPane" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!'V!!!!$Q!-1#%'=X2B&gt;(6T!!!,1!-!"'.P:'5!!""!-0````]'=W^V=G.F!!!71&amp;!!!Q!!!!%!!AFF=H*P=C"P&gt;81!&amp;%!Q`````QNO:8=A9W^N&lt;7&amp;O:!!11$$`````"U.P&lt;7VB&lt;G1!$%!Q`````Q."=G=!%E"!!!(`````!!9%18*H=Q!!,!$R!!!!!!!!!!%.2(*J&gt;G6S48.H,G.U&lt;!!71&amp;!!!A!&amp;!!=(48.H)'^V&gt;!!Q1(!!(A!!&amp;"*-:5.S&lt;XEW.&amp;BJ,GRW9WRB=X-!!""17%F%;7&gt;J&gt;'F[:8)A&lt;X6U!!!%!!!!)%"1!!-!!!!"!!)4:8*S&lt;X)A;7YA+'ZP)'6S=G^S+1!M!0%!!!!!!!!!!1V%=GFW:8*.=W=O9X2M!":!5!!#!!5!"Q:.=W=A;7Y!!#Z!=!!?!!!5%ERF1X*P?49U7'EO&lt;(:D&lt;'&amp;T=Q!!$V"9352J:WFU;8JF=C"J&lt;A"5!0!!$!!$!!1!#!!*!!I!#A!+!!I!#Q!+!!Q!$1-!!(A!!!E!!!!*!!!!$1I!!)E!!!!!!!!!!!!!!!!!!!!!!!!!#!!!!!!!!!!)!!!!E!!!!!!"!!Y!!!!!</Property>
 		<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
-		<Property Name="NI.ClassItem.Flags" Type="Int">1073750016</Property>
+		<Property Name="NI.ClassItem.Flags" Type="Int">1073741824</Property>
 		<Property Name="NI.ClassItem.IsStaticMethod" Type="Bool">false</Property>
 		<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
 		<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
-		<Property Name="NI.ClassItem.State" Type="Int">1115685392</Property>
+		<Property Name="NI.ClassItem.State" Type="Int">1107821072</Property>
 	</Item>
 	<Item Name="Close.vi" Type="VI" URL="../LeCroy64Xi/Close.vi">
 		<Property Name="NI.ClassItem.ConnectorPane" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!(*!!!!$Q!-1#%'=X2B&gt;(6T!!!,1!-!"'.P:'5!!""!-0````]'=W^V=G.F!!!71&amp;!!!Q!!!!%!!AFF=H*P=C"P&gt;81!&amp;%!Q`````QNO:8=A9W^N&lt;7&amp;O:!!11$$`````"U.P&lt;7VB&lt;G1!$%!Q`````Q."=G=!%E"!!!(`````!!9%18*H=Q!!,!$R!!!!!!!!!!%.2(*J&gt;G6S48.H,G.U&lt;!!71&amp;!!!A!&amp;!!=(48.H)'^V&gt;!![1(!!(A!!&amp;"*-:5.S&lt;XEW.&amp;BJ,GRW9WRB=X-!!"J'97NF5(*F=X.V=G6$&lt;WZU=G^M&lt;'6S)'^V&gt;!!!"!!!!#"!5!!$!!!!!1!#%W6S=G^S)'FO)#BO&lt;S"F=H*P=CE!,!$R!!!!!!!!!!%.2(*J&gt;G6S48.H,G.U&lt;!!71&amp;!!!A!&amp;!!='48.H)'FO!!!Y1(!!(A!!&amp;"*-:5.S&lt;XEW.&amp;BJ,GRW9WRB=X-!!"F'97NF5(*F=X.V=G6$&lt;WZU=G^M&lt;'6S)'FO!&amp;1!]!!-!!-!"!!)!!E!#A!+!!I!#A!,!!I!$!!.!Q!!?!!!$1A!!!E!!!!.#A!!D1M!!!!!!!!!!!!!!!!!!!!!!!!+!!!!!!!!!!I!!!#3!!!!!!%!$A!!!!!</Property>
